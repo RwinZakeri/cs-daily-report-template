@@ -10,7 +10,7 @@
 
 | مشخصه | مقدار |
 | ------------------------- | ----------------- |
-| **نام کارآموز**           | راحیل کشتگر         |
+| **نام کارآموز**           | اروین ذاکری         |
 | **نام کوردیناتور**        | shookfa  |
 | **شماره استپ**            | استپ ۰      |
 | **لینک سند استپ**         | [سند استپ ۰](https://github.com/cs-internship/cs-internship-spec/blob/full-stack-ai-engineer-course-with-old-csharp-content/courses/Step%200.md) |
