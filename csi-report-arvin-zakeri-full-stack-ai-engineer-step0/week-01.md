@@ -16,6 +16,9 @@
 | **لینک سند استپ**         | [سند استپ ۰](https://github.com/cs-internship/cs-internship-spec/blob/full-stack-ai-engineer-course-with-old-csharp-content/courses/Step%200.md) |
 | **ساعت توافقی هفتگی**     | ۲۱ ساعت         |
 | **قول استپ (ددلاین)**     | ۱۴۰۵-۱۰-۲۳         |
+| **گیت‌هاب**               | [RwinZakeri](https://github.com/RwinZakeri/) |
+| **لینکدین**               | [اروین ذاکری](https://www.linkedin.com/in/arvin-zakeri-71bb9b25a/) |
+| **ایکس**                  | [@RwinZakeri2006](https://x.com/RwinZakeri2006) |
 
 </div>
 
